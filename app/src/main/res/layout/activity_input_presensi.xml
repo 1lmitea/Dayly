@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/white"
+    tools:context=".InputPresensiActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Halo, inputkan\npresensi anda"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView style="@style/LabelInput" android:text="Tanggal" />
+    <EditText
+        android:id="@+id/etTanggal"
+        style="@style/InputEditText"
+        android:hint="DD/MM/YY"
+        android:focusable="false"
+        android:clickable="false"
+        android:text="15/12/2025" />
+    <TextView style="@style/LabelInput" android:text="Status" />
+    <RadioGroup
+        android:id="@+id/rgStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/rbHadir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hadir"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/rbSakit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sakit"
+            android:layout_marginStart="16dp"/>
+
+        <RadioButton
+            android:id="@+id/rbIzin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Izin"
+            android:layout_marginStart="16dp"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSimpanPresensi"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Simpan"
+        android:backgroundTint="@color/green_primary"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginTop="32dp"/>
+
+    <Button
+        android:id="@+id/btnBatal"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Batal"
+        android:backgroundTint="@color/gray_text"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
